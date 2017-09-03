@@ -22,8 +22,9 @@ MVP an architecture that provides code reusability and testability and help to w
 
 
 # MVP's rules for implementation at below,
---> View, only responsible for layouting/drawing UI as instructed by the Presenter. 
---> View delegates all the user interactions to its Presenter.
---> View never communicates with Model directly.
---> Presenter is responsible for delegating View’s requirements to Model and instructing View with actions for specific events.
---> Model is responsible for uploading/fetching the data to/from server, database and file system.
+* View, only responsible for layouting/drawing UI as instructed by the Presenter.
+* View delegates all the user interactions to its Presenter.
+* View never communicates with Model directly.
+* Presenter is responsible for delegating View’s requirements to Model and instructing View with actions for specific events.
+* Model is responsible for uploading/fetching the data to/from server, database and file system.
+
