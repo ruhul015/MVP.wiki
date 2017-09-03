@@ -14,6 +14,7 @@ MVP an architecture that provides code reusability and testability and help to w
 
 ### View
 --> each view has a presenter.
+--> acts as an instructor to the View.
 --> handles the presentation of the layout only responsibility is to draw ui with data as per the instructions provided by Presenter. Activities, fragment, dialogs, custom views are the view part of the application.
 
 ### Presenter
