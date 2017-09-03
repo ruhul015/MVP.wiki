@@ -28,3 +28,7 @@ MVP an architecture that provides code reusability and testability and help to w
 * Presenter is responsible for delegating View’s requirements to Model and instructing View with actions for specific events.
 * Model is responsible for uploading/fetching the data to/from server, database and file system.
 
+
+
+### Learning Resources,
+* https://blog.mindorks.com/essential-guide-for-designing-your-android-app-architecture-mvp-part-1-74efaf1cda40
