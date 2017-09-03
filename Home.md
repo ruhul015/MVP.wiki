@@ -9,16 +9,16 @@ MVP an architecture that provides code reusability and testability and help to w
 * Presenter
 
 ### Model
---> handles the data part of the application.
---> interact directly with Presenter by providing or getting data to or from presenter (vice versa).
+* handles the data part of the application.
+* interact directly with Presenter by providing or getting data to or from presenter (vice versa).
 
 ### View
---> handles the presentation of the layout only responsibility is to draw ui with data as per the instructions provided by Presenter. Activities, fragment, dialogs, custom views are the view part of the application.
+* handles the presentation of the layout only responsibility is to draw ui with data as per the instructions provided by Presenter. Activities, fragment, dialogs, custom views are the view part of the application.
 
 ### Presenter
---> each view has a presenter.
---> acts as an instructor to the View.
---> bridge between model and view as they do not interact each other directly.
+* each view has a presenter.
+* acts as an instructor to the View.
+* bridge between model and view as they do not interact each other directly.
 
 
 # MVP's rules for implementation at below,
